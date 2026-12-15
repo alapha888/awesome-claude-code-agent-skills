@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-34-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-35-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -22,7 +22,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 - Official and Discovery - 3 skills from Anthropic and Vercel to start and to find more
 - Planning and Coding Workflow - 12 skills that make agents plan, write less code and review their work
 - Design and Frontend - 9 skills for interfaces that look designed, not generated
-- Research, Memory and Writing - 6 skills for research, codebase maps, memory and clean prose
+- Research, Memory and Writing - 7 skills for research, codebase maps, memory and clean prose
 - Video and Security - 4 skills for programmatic video and authorised bug hunting
 
 ---
@@ -82,6 +82,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Humanizer](https://github.com/blader/humanizer) | Rewrites AI-sounding text so it reads like a person wrote it, without changing the facts |
 | [gutcheck](https://github.com/jain-eshan/gutcheck) | Market-research skill for Claude Code that plans a study, pulls live signals from the web and returns a verdict with evidence - free and open source |
 | [OpenAEO](https://github.com/wespreadjam/openaeo) | Free MIT skill that audits whether AI assistants recommend your product and returns a ranked fix list |
+| [Schema Markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/v3.0.4/skills/schema-markup/SKILL.md) | Checks structured data and proposes matching JSON-LD for a single web page. |
 
 ---
 

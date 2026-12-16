@@ -1,11 +1,11 @@
 # 🧩 Awesome Claude Code Agent Skills - Best Agent Skills for AI Coding Agents
 
-> A curated list of 37 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
+> A curated list of 39 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-37-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-39-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -13,7 +13,7 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 37 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 39 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
@@ -23,7 +23,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 - Planning and Coding Workflow - 12 skills that make agents plan, write less code and review their work
 - Design and Frontend - 11 skills for interfaces that look designed, not generated
 - Research, Memory and Writing - 7 skills for research, codebase maps, memory and clean prose
-- Video and Security - 4 skills for programmatic video and authorised bug hunting
+- Video and Security - 6 skills for programmatic video and authorised bug hunting
 - Related Lists - 10 related awesome lists
 
 ---
@@ -97,6 +97,8 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Claude Code skill bundle for authorised bug hunting and external red-team work across 24 vulnerability classes |
 | [ponytail-sec](https://github.com/andypitcher/ponytail-sec) | MIT security review skills for Claude Code, Cursor, Codex, Gemini and Copilot that hunt the smallest change that breaks an attack chain, with diff review, full audit and triage commands |
 | [Cloudflare Security Audit](https://github.com/cloudflare/security-audit-skill) | Free MIT skill that turns Claude Code, Codex or OpenCode into a security auditor with independently verified findings |
+| [rea-video](https://github.com/JuneYaooo/rea-video) | Free Apache-2.0 skill and CLI that reverse-engineers any video shot by shot, filmed, AI-generated or coded, and writes a remake plan for Claude Code and Codex |
+| [explainer-video](https://github.com/doorlessai/explainer-video) | Free MIT skill that recreates viral YouTube explainer styles in pure Three.js and Canvas code with no AI video cost, for Claude Code, Codex, Antigravity and Cursor | |
 
 ---
 

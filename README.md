@@ -1,11 +1,11 @@
 # 🧩 Awesome Claude Code Agent Skills - Best Agent Skills for AI Coding Agents
 
-> A curated list of 42 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
+> A curated list of 46 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-42-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-46-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -20,10 +20,10 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 ## Contents
 
 - Official and Discovery - 3 skills from Anthropic and Vercel to start and to find more
-- Planning and Coding Workflow - 14 skills that make agents plan, write less code and review their work
+- Planning and Coding Workflow - 17 skills that make agents plan, write less code and review their work
 - Design and Frontend - 11 skills for interfaces that look designed, not generated
 - Research, Memory and Writing - 8 skills for research, codebase maps, memory and clean prose
-- Video and Security - 6 skills for programmatic video and authorised bug hunting
+- Video and Security - 7 skills for programmatic video and authorised bug hunting
 - Related Lists - 10 related awesome lists
 
 ---
@@ -56,10 +56,13 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [nathanonn/agent-skills](https://github.com/nathanonn/agent-skills) | 16 skills and 2 Claude Code plugins for planning, orchestration, handoffs, WordPress, design systems and testing, installable in Claude Code, Codex and 
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 26 MIT skills for the full dev lifecycle - spec, plan, build, test, review and ship - for Claude Code, Codex, Cursor and more |
 | [gstack](https://github.com/garrytan/gstack) | Free MIT skill pack for Claude Code and Codex that reviews diffs, tests in a real browser, guards destructive commands and opens evidence-carrying PRs |Cursor |
-
+| [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | Splits work into blocks and formally checks each one, turning prompts into verified production-ready code |
+| [rederive](https://github.com/EricJujianZou/rederive) | Quizzes you until you can explain AI-written code, in an interview or at work |
+| [skill-distill](https://github.com/sybil-solutions/skill-distill) | Distills a good Claude Code or Codex session into a skill an open-weight model can follow |
 ---
 
 ## Design and Frontend
+
 
 | Skill | What it does |
 | --- | --- |

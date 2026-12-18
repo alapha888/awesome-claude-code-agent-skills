@@ -105,6 +105,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Cloudflare Security Audit](https://github.com/cloudflare/security-audit-skill) | Free MIT skill that turns Claude Code, Codex or OpenCode into a security auditor with independently verified findings |
 | [rea-video](https://github.com/JuneYaooo/rea-video) | Free Apache-2.0 skill and CLI that reverse-engineers any video shot by shot, filmed, AI-generated or coded, and writes a remake plan for Claude Code and Codex |
 | [explainer-video](https://github.com/doorlessai/explainer-video) | Free MIT skill that recreates viral YouTube explainer styles in pure Three.js and Canvas code with no AI video cost, for Claude Code, Codex, Antigravity and Cursor | |
+| [Cinetic](https://github.com/Leonxlnx/cinetic) | Free MIT motion design skill that turns a brief into a launch film with editable code, rendered locally |
 
 ---
 

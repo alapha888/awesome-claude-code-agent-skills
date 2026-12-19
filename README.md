@@ -1,11 +1,11 @@
 # 🧩 Awesome Claude Code Agent Skills - Best Agent Skills for AI Coding Agents
 
-> A curated list of 46 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
+> A curated list of 48 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-46-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-48-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -13,16 +13,16 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 46 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 48 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
 ## Contents
 
 - Official and Discovery - 3 skills from Anthropic and Vercel to start and to find more
-- Planning and Coding Workflow - 17 skills that make agents plan, write less code and review their work
+- Planning and Coding Workflow - 18 skills that make agents plan, write less code and review their work
 - Design and Frontend - 11 skills for interfaces that look designed, not generated
-- Research, Memory and Writing - 8 skills for research, codebase maps, memory and clean prose
+- Research, Memory and Writing - 9 skills for research, codebase maps, memory and clean prose
 - Video and Security - 7 skills for programmatic video and authorised bug hunting
 - Related Lists - 10 related awesome lists
 
@@ -59,6 +59,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | Splits work into blocks and formally checks each one, turning prompts into verified production-ready code |
 | [rederive](https://github.com/EricJujianZou/rederive) | Quizzes you until you can explain AI-written code, in an interview or at work |
 | [skill-distill](https://github.com/sybil-solutions/skill-distill) | Distills a good Claude Code or Codex session into a skill an open-weight model can follow |
+| [milad-ahmd/agent-skills](https://github.com/milad-ahmd/agent-skills) | Free MIT pack of 99 tested agent skills for Claude Code, Cursor, Codex and Cline that review PRs, find dead code and leaked secrets, and audit packages, with 2,376 unit tests and one-line install |
 ---
 
 ## Design and Frontend
@@ -92,6 +93,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [OpenAEO](https://github.com/wespreadjam/openaeo) | Free MIT skill that audits whether AI assistants recommend your product and returns a ranked fix list |
 | [Schema Markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/v3.0.4/skills/schema-markup/SKILL.md) | Checks structured data and proposes matching JSON-LD for a single web page. |
 | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 5 clinical and nutrition SKILL.md agent skills (medical Q&A, lab-result interpretation, WHO Asia-Pacific BMI/TDEE and GLP-1 nutrition, maternal/family wellness, 8-language SEA health) backed by a zero-auth Remote MCP server - CC-BY-4.0 |
+| [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Free MIT library of 177 validated agent skills that turn Claude Code, Codex or Cursor into an AI scientist, covering biology, chemistry, medicine, drug discovery and data analysis |
 
 ---
 

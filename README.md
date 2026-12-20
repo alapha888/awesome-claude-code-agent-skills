@@ -60,7 +60,6 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [rederive](https://github.com/EricJujianZou/rederive) | Quizzes you until you can explain AI-written code, in an interview or at work |
 | [skill-distill](https://github.com/sybil-solutions/skill-distill) | Distills a good Claude Code or Codex session into a skill an open-weight model can follow |
 | [milad-ahmd/agent-skills](https://github.com/milad-ahmd/agent-skills) | Free MIT pack of 99 tested agent skills for Claude Code, Cursor, Codex and Cline that review PRs, find dead code and leaked secrets, and audit packages, with 2,376 unit tests and one-line install |
-
 | [antialgorithm](https://github.com/mankidev/antialgorithm) | MIT agent skill that steers the model away from its first, most average pick in creative work - names, ideas, posters and UI |
 ---
 
